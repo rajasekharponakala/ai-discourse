@@ -69,6 +69,29 @@
   },
   "runs": [
     {
+      "at": "2026-11-30T03:28:22Z",
+      "accounts": [],
+      "ok_accounts": 0,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 0.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 973.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2026-12-25T19:05:47Z",
+        "runs_left": 308,
+        "reserve": 100.0,
+        "allowance": 2.83,
+        "bank": 5.24,
+        "run_budget": 5.24,
+        "credits_per_scrape": 9.34
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
       "at": "2026-11-29T20:36:42Z",
       "accounts": [
         "satyanadella"
@@ -510,31 +533,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-11-22T09:55:59Z",
-      "accounts": [],
-      "ok_accounts": 0,
-      "fresh_posts": 0,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 0.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 0.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-11-25T19:05:47Z",
-        "runs_left": 41,
-        "reserve": 100.0,
-        "allowance": 0.0,
-        "bank": 0.0,
-        "run_budget": 0.0,
-        "credits_per_scrape": 10.0
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.343,
-  "credit_bank": 2.401
+  "credit_bank": 5.235
 }
