@@ -74,6 +74,29 @@
   },
   "runs": [
     {
+      "at": "2026-12-07T03:32:21Z",
+      "accounts": [],
+      "ok_accounts": 0,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 0.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 928.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2026-12-25T19:05:47Z",
+        "runs_left": 224,
+        "reserve": 100.0,
+        "allowance": 3.7,
+        "bank": 4.03,
+        "run_budget": 4.03,
+        "credits_per_scrape": 9.06
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
       "at": "2026-12-06T21:54:43Z",
       "accounts": [
         "LisaSu"
@@ -523,31 +546,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-11-27T16:43:59Z",
-      "accounts": [],
-      "ok_accounts": 0,
-      "fresh_posts": 0,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 0.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 991.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 338,
-        "reserve": 100.0,
-        "allowance": 2.64,
-        "bank": 3.91,
-        "run_budget": 3.91,
-        "credits_per_scrape": 9.7
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.058,
-  "credit_bank": 0.333
+  "credit_bank": 4.029
 }
