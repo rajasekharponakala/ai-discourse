@@ -75,6 +75,29 @@
   },
   "runs": [
     {
+      "at": "2026-12-08T18:37:11Z",
+      "accounts": [],
+      "ok_accounts": 0,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 0.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 919.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2026-12-25T19:05:47Z",
+        "runs_left": 205,
+        "reserve": 100.0,
+        "allowance": 4.0,
+        "bank": 6.73,
+        "run_budget": 6.73,
+        "credits_per_scrape": 9.04
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
       "at": "2026-12-08T05:05:25Z",
       "accounts": [
         "Benioff"
@@ -524,33 +547,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-11-28T20:11:11Z",
-      "accounts": [
-        "sundarpichai"
-      ],
-      "ok_accounts": 1,
-      "fresh_posts": 0,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 9.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 991.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 324,
-        "reserve": 100.0,
-        "allowance": 2.75,
-        "bank": 12.04,
-        "run_budget": 12.04,
-        "credits_per_scrape": 9.7
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.041,
-  "credit_bank": 2.733
+  "credit_bank": 6.728
 }
