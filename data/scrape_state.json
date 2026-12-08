@@ -70,9 +70,35 @@
     "kevin_scott": "2026-12-04T06:50:54Z",
     "ajassy": "2026-12-05T01:00:32Z",
     "tim_cook": "2026-12-06T03:17:05Z",
-    "lisasu": "2026-12-06T21:54:43Z"
+    "lisasu": "2026-12-06T21:54:43Z",
+    "benioff": "2026-12-08T05:05:25Z"
   },
   "runs": [
+    {
+      "at": "2026-12-08T05:05:25Z",
+      "accounts": [
+        "Benioff"
+      ],
+      "ok_accounts": 1,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 9.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 928.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2026-12-25T19:05:47Z",
+        "runs_left": 212,
+        "reserve": 100.0,
+        "allowance": 3.91,
+        "bank": 11.73,
+        "run_budget": 11.73,
+        "credits_per_scrape": 9.06
+      },
+      "error_count": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-07T15:30:40Z",
       "accounts": [],
@@ -523,31 +549,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-11-28T10:31:33Z",
-      "accounts": [],
-      "ok_accounts": 0,
-      "fresh_posts": 0,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 0.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 991.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 329,
-        "reserve": 100.0,
-        "allowance": 2.71,
-        "bank": 9.29,
-        "run_budget": 9.29,
-        "credits_per_scrape": 9.7
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
-  "avg_credits_per_scrape": 9.058,
-  "credit_bank": 7.827
+  "avg_credits_per_scrape": 9.041,
+  "credit_bank": 2.733
 }
