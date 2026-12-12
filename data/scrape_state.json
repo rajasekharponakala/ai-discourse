@@ -78,6 +78,29 @@
   },
   "runs": [
     {
+      "at": "2026-12-12T14:52:15Z",
+      "accounts": [],
+      "ok_accounts": 0,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 0.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 892.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2026-12-25T19:05:47Z",
+        "runs_left": 159,
+        "reserve": 100.0,
+        "allowance": 4.98,
+        "bank": 6.83,
+        "run_budget": 6.83,
+        "credits_per_scrape": 9.01
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
       "at": "2026-12-11T23:37:55Z",
       "accounts": [
         "julien_c"
@@ -529,33 +552,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-12-01T06:56:11Z",
-      "accounts": [
-        "johnschulman2"
-      ],
-      "ok_accounts": 1,
-      "fresh_posts": 1,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 9.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 973.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 295,
-        "reserve": 100.0,
-        "allowance": 2.96,
-        "bank": 11.09,
-        "run_budget": 11.09,
-        "credits_per_scrape": 9.34
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.014,
-  "credit_bank": 1.844
+  "credit_bank": 6.825
 }
