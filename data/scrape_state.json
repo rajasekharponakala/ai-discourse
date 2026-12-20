@@ -82,6 +82,29 @@
   },
   "runs": [
     {
+      "at": "2026-12-20T12:26:41Z",
+      "accounts": [],
+      "ok_accounts": 0,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 0.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 134.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2026-12-25T19:05:47Z",
+        "runs_left": 64,
+        "reserve": 100.0,
+        "allowance": 0.53,
+        "bank": 1.77,
+        "run_budget": 1.77,
+        "credits_per_scrape": 9.0
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
       "at": "2026-12-20T05:09:48Z",
       "accounts": [],
       "ok_accounts": 0,
@@ -523,33 +546,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-12-13T06:27:59Z",
-      "accounts": [
-        "DavidSHolz"
-      ],
-      "ok_accounts": 1,
-      "fresh_posts": 3,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 9.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 892.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 151,
-        "reserve": 100.0,
-        "allowance": 5.25,
-        "bank": 12.07,
-        "run_budget": 12.07,
-        "credits_per_scrape": 9.01
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.004,
-  "credit_bank": 1.235
+  "credit_bank": 1.766
 }
