@@ -82,6 +82,29 @@
   },
   "runs": [
     {
+      "at": "2026-12-21T05:46:51Z",
+      "accounts": [],
+      "ok_accounts": 0,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 0.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 134.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2026-12-25T19:05:47Z",
+        "runs_left": 55,
+        "reserve": 100.0,
+        "allowance": 0.62,
+        "bank": 3.53,
+        "run_budget": 3.53,
+        "credits_per_scrape": 9.0
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
       "at": "2026-12-20T23:37:15Z",
       "accounts": [],
       "ok_accounts": 0,
@@ -519,33 +542,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-12-15T11:32:49Z",
-      "accounts": [
-        "amasad"
-      ],
-      "ok_accounts": 1,
-      "fresh_posts": 1,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 9.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 874.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 124,
-        "reserve": 100.0,
-        "allowance": 6.24,
-        "bank": 11.63,
-        "run_budget": 11.63,
-        "credits_per_scrape": 9.01
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.004,
-  "credit_bank": 2.909
+  "credit_bank": 3.527
 }
