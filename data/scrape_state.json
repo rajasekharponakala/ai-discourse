@@ -86,6 +86,29 @@
   },
   "runs": [
     {
+      "at": "2026-12-26T13:15:03Z",
+      "accounts": [],
+      "ok_accounts": 0,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 0.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 1982.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2027-01-25T19:05:47Z",
+        "runs_left": 363,
+        "reserve": 100.0,
+        "allowance": 5.18,
+        "bank": 8.32,
+        "run_budget": 8.32,
+        "credits_per_scrape": 9.0
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    {
       "at": "2026-12-26T06:00:09Z",
       "accounts": [
         "kaifulee"
@@ -529,31 +552,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-12-20T18:29:24Z",
-      "accounts": [],
-      "ok_accounts": 0,
-      "fresh_posts": 0,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 0.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 134.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 61,
-        "reserve": 100.0,
-        "allowance": 0.56,
-        "bank": 2.32,
-        "run_budget": 2.32,
-        "credits_per_scrape": 9.0
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.001,
-  "credit_bank": 3.139
+  "credit_bank": 8.324
 }
