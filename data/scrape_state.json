@@ -81,9 +81,35 @@
     "rauchg": "2026-12-19T18:28:56Z",
     "alighodsi": "2026-12-23T11:32:56Z",
     "levie": "2026-12-25T06:12:10Z",
-    "richardsocher": "2026-12-25T19:53:48Z"
+    "richardsocher": "2026-12-25T19:53:48Z",
+    "kaifulee": "2026-12-26T06:00:09Z"
   },
   "runs": [
+    {
+      "at": "2026-12-26T06:00:09Z",
+      "accounts": [
+        "kaifulee"
+      ],
+      "ok_accounts": 1,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 9.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 1991.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2027-01-25T19:05:47Z",
+        "runs_left": 367,
+        "reserve": 100.0,
+        "allowance": 5.15,
+        "bank": 12.14,
+        "run_budget": 12.14,
+        "credits_per_scrape": 9.0
+      },
+      "error_count": 0,
+      "errors": []
+    },
     {
       "at": "2026-12-26T00:06:38Z",
       "accounts": [],
@@ -526,31 +552,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-12-20T12:26:41Z",
-      "accounts": [],
-      "ok_accounts": 0,
-      "fresh_posts": 0,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 0.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 134.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 64,
-        "reserve": 100.0,
-        "allowance": 0.53,
-        "bank": 1.77,
-        "run_budget": 1.77,
-        "credits_per_scrape": 9.0
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.001,
-  "credit_bank": 6.986
+  "credit_bank": 3.139
 }
