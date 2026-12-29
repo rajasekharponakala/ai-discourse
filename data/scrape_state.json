@@ -91,6 +91,33 @@
   },
   "runs": [
     {
+      "at": "2026-12-29T12:39:31Z",
+      "accounts": [
+        "xai"
+      ],
+      "ok_accounts": 0,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 0.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 1937.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2027-01-25T19:05:47Z",
+        "runs_left": 328,
+        "reserve": 100.0,
+        "allowance": 5.6,
+        "bank": 16.97,
+        "run_budget": 16.97,
+        "credits_per_scrape": 9.0
+      },
+      "error_count": 1,
+      "errors": [
+        "https://x.com/xai: scrape failed for https://x.com/xai: Unexpected error during scrape: Status code 404. The requested Exchange record was not found. - No additional error details provided."
+      ]
+    },
+    {
       "at": "2026-12-29T02:59:56Z",
       "accounts": [
         "xai"
@@ -546,31 +573,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-12-23T19:02:54Z",
-      "accounts": [],
-      "ok_accounts": 0,
-      "fresh_posts": 0,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 0.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 125.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 25,
-        "reserve": 100.0,
-        "allowance": 1.0,
-        "bank": 1.83,
-        "run_budget": 1.83,
-        "credits_per_scrape": 9.0
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.001,
-  "credit_bank": 11.373
+  "credit_bank": 16.974
 }
