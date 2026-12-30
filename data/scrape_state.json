@@ -89,9 +89,38 @@
     "garrytan": "2026-12-27T23:58:19Z",
     "aiatmeta": "2026-12-28T06:46:06Z",
     "mistralai": "2026-12-29T21:15:01Z",
-    "nvidia": "2026-12-30T02:44:35Z"
+    "nvidia": "2026-12-30T02:44:35Z",
+    "perplexity_ai": "2026-12-30T19:37:58Z"
   },
   "runs": [
+    {
+      "at": "2026-12-30T19:37:58Z",
+      "accounts": [
+        "xai",
+        "perplexity_ai"
+      ],
+      "ok_accounts": 1,
+      "fresh_posts": 0,
+      "published_posts": 0,
+      "out_of_credits": false,
+      "credits_spent": 9.0,
+      "budget": {
+        "mode": "budget",
+        "remaining_credits": 1919.0,
+        "plan_credits": 1000.0,
+        "billing_period_end": "2027-01-25T19:05:47Z",
+        "runs_left": 312,
+        "reserve": 100.0,
+        "allowance": 5.83,
+        "bank": 21.94,
+        "run_budget": 21.94,
+        "credits_per_scrape": 9.0
+      },
+      "error_count": 1,
+      "errors": [
+        "https://x.com/xai: scrape failed for https://x.com/xai: Unexpected error during scrape: Status code 404. The requested Exchange record was not found. - No additional error details provided."
+      ]
+    },
     {
       "at": "2026-12-30T11:56:30Z",
       "accounts": [
@@ -566,31 +595,8 @@
       },
       "error_count": 0,
       "errors": []
-    },
-    {
-      "at": "2026-12-24T22:59:35Z",
-      "accounts": [],
-      "ok_accounts": 0,
-      "fresh_posts": 0,
-      "published_posts": 0,
-      "out_of_credits": false,
-      "credits_spent": 0.0,
-      "budget": {
-        "mode": "budget",
-        "remaining_credits": 125.0,
-        "plan_credits": 1000.0,
-        "billing_period_end": "2026-12-25T19:05:47Z",
-        "runs_left": 11,
-        "reserve": 100.0,
-        "allowance": 2.27,
-        "bank": 8.55,
-        "run_budget": 8.55,
-        "credits_per_scrape": 9.0
-      },
-      "error_count": 0,
-      "errors": []
     }
   ],
   "avg_credits_per_scrape": 9.001,
-  "credit_bank": 16.112
+  "credit_bank": 12.942
 }
